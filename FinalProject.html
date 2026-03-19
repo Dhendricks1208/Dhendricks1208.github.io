@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Final Project</title>
+        <link rel="stylesheet" href="FinalStyle.css">
+        <style>
+            body {
+                background-color: #1d0244;
+                font-family: Arial, sans-serif;
+            }
+
+            /* Here is where I can style the meme image */
+            #meme {
+                width: 150px;
+                /* This is Required for my meme to move */
+                position: absolute; 
+                top: 100px;
+                left: 100px;
+            }
+
+            /* These are my style buttons */
+            button {
+                padding: 10px 20px;
+                margin: 10px;
+                font-size: 16px;
+            }
+
+            /* This is where my message will be displayed */
+            #message {
+                margin-top: 20px;
+                font-weight: bold;
+                color: purple;
+            }
+        </style>
+
+    </head>
+    <body onload="tableStart();">
+        <header>
+            <h1>Final Project Home</h1>
+
+            <nav>
+                <h2>
+                    <a href="./index.html">UAT</a>
+                    <a href="./boards.html">Boards</a>
+                    <a href="./game.html">Game Page</a>
+                    <a href="./strings.html">Input Validation Page</a>
+                    <a href="./eventDrivenProgramming.html">Moving Meme</a>
+                    <a href="./Table.html">Table Creation Page</a>
+                    <a href="./Palindrome.html">Palindrome Checker</a>
+                </h2>
+            </nav>
+
+        </header>
+
+        <!-- My start button that calls the JS function-->
+        <button id="startBtn" onclick="startMovement()">Start</button>
+
+        <!-- My stop button that called the JS function-->
+        <button id="stopBtn" onclick="stopMovement()" disabled>Stop</button>
+
+        <!-- This is my meme image that will move on the button click -->
+        <img id="meme" src="heart-meme.png" alt="meme">
+
+        <!-- Area for innerHTML messages -->
+        <div id="message"></div>
+
+        <!-- Required form with submit -->
+        <form onsubmit="validateInput(); return false;">
+
+            <!-- Text input -->
+            <input type="text" id="userInput">
+
+            <!-- Submit button -->
+            <input type="submit" value="Submit">
+
+            <!-- Here is my validation message-->
+            <div id="validationMessage"></div>
+        </form>
+
+        <!-- My added audio sound-->
+        <audio id="moveSound">
+            <source src="so-cute.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- Link to external JavaScript file -->
+        <script src="FinalScript.js"></script>
+
+        <main>
+
+        </main>
+    </body>
+</html>
